@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oliebollen Veenendaal – Oliebollenkraam bij de Praxis, Woonboulevard Veenendaal</title>
-<meta name="description" content="Oliebollen kopen in Veenendaal? De oliebollenkraam van Johan en Kelly Ordelman staat bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan). Vers gebakken, maandag t/m zaterdag 11:00–17:30 uur (zondag gesloten), open tot en met 31 januari.">
+<meta name="description" content="Oliebollen kopen in Veenendaal? De oliebollenkraam van Johan en Kelly Ordelman staat bij de Praxis op Woonboulevard Veenendaal. Vers gebakken, met specials zoals Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Maandag t/m zaterdag 11:00–17:30 uur (zondag gesloten).">
 <link rel="canonical" href="https://oliebol.net/">
 <meta name="theme-color" content="#FFD000">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="De Oliebollen Bakkerij">
 <meta property="og:title" content="Oliebollen Veenendaal – bij de Praxis, Woonboulevard Veenendaal">
-<meta property="og:description" content="Vers gebakken oliebollen, appelbeignets en zaterdag-specials. Bij de Praxis, Woonboulevard Veenendaal. Maandag t/m zaterdag 11:00–17:30 uur.">
+<meta property="og:description" content="Vers gebakken oliebollen en specials, bij de Praxis op Woonboulevard Veenendaal. Maandag t/m zaterdag 11:00–17:30 uur. Elke zaterdag tot kerst extra specials in de vitrine.">
 <meta property="og:url" content="https://oliebol.net/">
 <meta property="og:image" content="https://oliebol.net/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 :root{--y:#FFD000;--k:#0B0B0B;--cream:#FFF8E6;--muted:#5b5240}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--k);background:var(--cream)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 h1,h2,h3,.disp{font-family:"Anton",Impact,"Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin:0}
@@ -40,7 +40,13 @@ h3{font-size:1.5rem}
 .brand span{color:var(--y)}
 .top nav a{text-decoration:none;font-weight:700;font-size:.92rem;margin-left:18px;opacity:.9}
 .top nav a:hover{color:var(--y)}
-@media (max-width:720px){.top nav{display:none}}
+@media (max-width:720px){
+ .top .wrap{flex-wrap:wrap;height:auto;min-height:58px;padding:10px 20px 8px}
+ .top nav{display:flex;flex-wrap:wrap;width:100%;gap:6px 0;padding:4px 0 2px}
+ .top nav a{margin:0 16px 0 0;font-size:.86rem}
+}
+section[id],#route{scroll-margin-top:76px}
+@media (max-width:720px){section[id],#route{scroll-margin-top:112px}}
 .hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2a1a0e}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(0,0,0,.78) 100%)}
@@ -65,13 +71,16 @@ section{padding:72px 0}
 .dark h2 .y,.y{color:var(--y)}
 .lead{max-width:62ch;margin:14px 0 34px;font-size:1.06rem}
 .dark .lead{color:#ddd}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
-@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(5,1fr)}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
 .card{background:#161616;border:2px solid #262626}
-.card img{aspect-ratio:1;object-fit:cover;width:100%}
+.card img{aspect-ratio:1;object-fit:cover;width:100%;height:auto}
 .card div{padding:14px 16px 18px}
-.card h3{color:var(--y)}
+.card h3{color:var(--y);font-size:clamp(1.15rem,1.7vw,1.45rem)}
 .card p{margin:6px 0 0;font-size:.95rem;color:#cfcfcf}
+.card.naam{display:flex}
+.card.naam .plaat{flex:1;display:flex;align-items:center;justify-content:center;padding:18px;text-align:center;background:linear-gradient(180deg,#1b1b1b,#121212);min-height:180px}
+.card.naam h3{font-size:clamp(1.45rem,2.6vw,1.95rem);color:var(--y)}
 .note{margin-top:26px;font-weight:700}
 .hours{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 @media (max-width:820px){.hours{grid-template-columns:1fr}}
@@ -105,7 +114,7 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
  "name":"De Oliebollen Bakkerij",
  "alternateName":["Oliebollenkraam Woonboulevard Veenendaal","Oliebollenkraam Ordelman","Oliebollenkraam bij de Praxis Veenendaal"],
  "slogan":"Dagelijks vers gebakken",
- "description":"Seizoensgebonden oliebollenkraam van Johan en Kelly Ordelman bij de Praxis op Woonboulevard Veenendaal. Vers gebakken oliebollen met en zonder krenten, appelbeignets en elke zaterdag tot kerst specials.",
+ "description":"Seizoensgebonden oliebollenkraam van Johan en Kelly Ordelman bij de Praxis op Woonboulevard Veenendaal. Vers gebakken oliebollen met en zonder krenten en specials: Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst extra specials in de vitrine.",
  "url":"https://oliebol.net/",
  "image":["https://oliebol.net/img/og.jpg","https://oliebol.net/img/hero-1800.webp"],
  "logo":"https://oliebol.net/img/icon-512.png",
@@ -127,8 +136,16 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Assortiment","itemListElement":[
   {"@type":"Offer","itemOffered":{"@type":"Product","name":"Oliebollen met krenten"}},
   {"@type":"Offer","itemOffered":{"@type":"Product","name":"Oliebollen zonder krenten"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Oreo"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Toffee"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Tompouce"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Bueno"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Choco"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Appelbol"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Stoofpeer"}},
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Banaan"}},
   {"@type":"Offer","itemOffered":{"@type":"Product","name":"Appelbeignets"}},
-  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Zaterdag-specials: Oreo, banaan, chocolade met witte drizzle"}}]}
+  {"@type":"Offer","itemOffered":{"@type":"Product","name":"Berliner"}}]}
 }
 </script>
 <script type="application/ld+json">
@@ -139,7 +156,7 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
   {"@type":"Question","name":"Waar kan ik oliebollen kopen in Veenendaal?","acceptedAnswer":{"@type":"Answer","text":"Bij de oliebollenkraam van Johan en Kelly Ordelman, bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49, 3903 AX Veenendaal). De oliebollen worden er de hele dag door vers gebakken en je kunt gratis parkeren voor de deur."}},
   {"@type":"Question","name":"Wat zijn de openingstijden van de oliebollenkraam bij de Praxis in Veenendaal?","acceptedAnswer":{"@type":"Answer","text":"Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari gesloten. De kraam is open tot en met 31 januari."}},
   {"@type":"Question","name":"Is de oliebollenkraam open met oud en nieuw?","acceptedAnswer":{"@type":"Answer","text":"Ja. Op oudejaarsdag, 31 december, is de kraam extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, is de kraam gesloten."}},
-  {"@type":"Question","name":"Welke specials zijn er op zaterdag?","acceptedAnswer":{"@type":"Answer","text":"Elke zaterdag tot kerst liggen er specials in de vitrine, zoals bollen met Oreo, met banaan en met chocolade en een witte drizzle. Daarnaast zijn er altijd appelbeignets en klassieke oliebollen."}},
+  {"@type":"Question","name":"Welke specials hebben jullie?","acceptedAnswer":{"@type":"Answer","text":"De specials zijn Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst liggen er extra specials in de vitrine. Daarnaast zijn er klassieke oliebollen, met of zonder krenten."}},
   {"@type":"Question","name":"Zijn er oliebollen met en zonder krenten?","acceptedAnswer":{"@type":"Answer","text":"Ja. Je kunt bij de kraam kiezen uit klassieke oliebollen met krenten en oliebollen zonder krenten, allebei vers gebakken."}}
  ]
 }
@@ -158,13 +175,14 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
   <span class="tag">Dagelijks vers gebakken</span>
   <h1>Oliebollen <span class="y">Veenendaal</span><span class="sub">De Oliebollen Bakkerij<br>bij de Praxis, Woonboulevard Veenendaal</span></h1>
   <div class="btns">
-   <a class="btn p" href="#tijden">Openingstijden</a>
+   <a class="btn p" href="#specials">Specials</a>
+   <a class="btn s" href="#tijden">Openingstijden</a>
    <a class="btn s" href="https://www.google.com/maps/search/?api=1&amp;query=52.0120978,5.5592703" target="_blank" rel="noopener">Route plannen</a>
   </div>
  </div>
 </section>
 
-<div class="strip"><div class="wrap"><span>Ma t/m za 11:00–17:30</span><span class="dot">•</span><span>Zondag gesloten</span><span class="dot">•</span><span>Open t/m 31 januari</span><span class="dot">•</span><span>Gratis parkeren</span></div></div>
+<div class="strip"><div class="wrap"><span>Ma t/m za 11:00–17:30</span><span class="dot">•</span><span>Zondag gesloten</span><span class="dot">•</span><span>Open t/m 31 januari</span><span class="dot">•</span><span>Elke zaterdag tot kerst extra specials</span><span class="dot">•</span><span>Gratis parkeren</span></div></div>
 
 <section id="over"><div class="wrap intro">
  <div>
@@ -177,13 +195,19 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
 </div></section>
 
 <section id="specials" class="dark"><div class="wrap">
- <h2>Zaterdag-<span class="y">specials</span></h2>
- <p class="lead">Elke zaterdag tot kerst ligt de vitrine vol specials, zoals bollen met Oreo, met banaan en met chocolade en een witte drizzle. En natuurlijk zijn er altijd warme appelbeignets en de klassieke oliebol, met of zonder krenten.</p>
+ <h2>Specials</h2>
+ <p class="lead">Elke zaterdag tot kerst extra specials in de vitrine. Ons aanbod specials: Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner.</p>
  <div class="grid">
-  <article class="card"><img src="img/oreo.webp" alt="Bollen met witte glazuur en een Oreo-koekje erop" width="800" height="800" loading="lazy"><div><h3>Oreo</h3><p>Witte glazuur met een Oreo erop.</p></div></article>
-  <article class="card"><img src="img/banaan.webp" alt="Bollen met banaanglazuur en een stukje banaan" width="800" height="800" loading="lazy"><div><h3>Banaan</h3><p>Zachte banaanglazuur met een fruitig accent.</p></div></article>
-  <article class="card"><img src="img/chocolade.webp" alt="Bollen met chocolade en witte drizzle" width="800" height="800" loading="lazy"><div><h3>Chocolade</h3><p>Chocolade met een witte drizzle.</p></div></article>
-  <article class="card"><img src="img/appelbeignet.webp" alt="Bakplaat met vers gebakken appelbeignets met kaneelsuiker" width="800" height="800" loading="lazy"><div><h3>Appelbeignet</h3><p>Warm, met een laagje suiker.</p></div></article>
+  <article class="card"><img src="img/oreo.webp" alt="Oliebollen met witte glazuur en een Oreo erop" width="800" height="800" loading="lazy"><div><h3>Oreo</h3><p>Met een Oreo erop.</p></div></article>
+  <article class="card"><img src="img/toffee.webp" alt="Oliebollen met toffeeglazuur en een toffee erop" width="800" height="800" loading="lazy"><div><h3>Toffee</h3></div></article>
+  <article class="card naam"><div class="plaat"><h3>Tompouce</h3></div></article>
+  <article class="card naam"><div class="plaat"><h3>Bueno</h3></div></article>
+  <article class="card"><img src="img/chocolade.webp" alt="Oliebollen met chocolade en een witte drizzle" width="800" height="800" loading="lazy"><div><h3>Choco</h3><p>Met een witte drizzle.</p></div></article>
+  <article class="card naam"><div class="plaat"><h3>Appelbol</h3></div></article>
+  <article class="card naam"><div class="plaat"><h3>Stoofpeer</h3></div></article>
+  <article class="card"><img src="img/banaan.webp" alt="Oliebollen met geel glazuur en een stukje banaan" width="800" height="800" loading="lazy"><div><h3>Banaan</h3><p>Met geel glazuur.</p></div></article>
+  <article class="card"><img src="img/appelbeignet.webp" alt="Bakplaat met vers gebakken appelbeignets met suiker" width="800" height="800" loading="lazy"><div><h3>Appelbeignets</h3></div></article>
+  <article class="card"><img src="img/berliner.webp" alt="Berliner bollen met gele room en poedersuiker in de vitrine" width="800" height="800" loading="lazy"><div><h3>Berliner</h3><p>Met gele room.</p></div></article>
  </div>
  <p class="note">Altijd verkrijgbaar: de klassieke oliebol, met of zonder krenten.</p>
 </div></section>
@@ -225,7 +249,7 @@ footer strong{color:#fff;font-family:"Anton",Impact,sans-serif;text-transform:up
  <details open><summary>Waar kan ik oliebollen kopen in Veenendaal?</summary><p>Bij onze oliebollenkraam bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49, 3903 AX Veenendaal). We bakken er de hele dag door vers en je parkeert gratis voor de deur.</p></details>
  <details><summary>Wat zijn de openingstijden?</summary><p>Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag zijn we gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari zijn we gesloten. We zijn open tot en met 31 januari.</p></details>
  <details><summary>Zijn jullie open met oud en nieuw?</summary><p>Ja. Op oudejaarsdag, 31 december, zijn we extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, zijn we gesloten.</p></details>
- <details><summary>Welke specials zijn er op zaterdag?</summary><p>Elke zaterdag tot kerst liggen er specials in de vitrine, zoals bollen met Oreo, met banaan en met chocolade en een witte drizzle. Daarnaast zijn er altijd appelbeignets en klassieke oliebollen.</p></details>
+ <details><summary>Welke specials hebben jullie?</summary><p>De specials zijn Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst liggen er extra specials in de vitrine. Daarnaast zijn er klassieke oliebollen, met of zonder krenten.</p></details>
  <details><summary>Hebben jullie oliebollen met en zonder krenten?</summary><p>Ja. Je kiest zelf: klassieke oliebollen met krenten of zonder krenten, allebei vers gebakken.</p></details>
 </div></section>
 </main>
