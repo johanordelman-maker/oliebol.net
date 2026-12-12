@@ -1,15 +1,23 @@
-# De Oliebollen Bakkerij – Oliebollen Veenendaal, bij de Praxis
+# De Oliebollen Bakkerij – oliebollen in Veenendaal, bij de Praxis
 
-> Oliebollenkraam van Johan en Kelly Ordelman op Woonboulevard Veenendaal, bij de Praxis (Groeneveldselaan 49, 3903 AX Veenendaal). Vers gebakken oliebollen met en zonder krenten en specials: Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst extra specials in de vitrine.
+> De Oliebollen Bakkerij is de oliebollenkraam van Johan en Kelly Ordelman op Woonboulevard Veenendaal, bij de Praxis (Groeneveldselaan 49, 3903 AX Veenendaal). Dagelijks vers gebakken oliebollen met en zonder krenten, appelbeignets en specials. Gebakken in arachideolie (pinda-olie). Dit is een informatiesite: er kan niet online besteld worden, kopen doe je bij de kraam.
 
-## Waar oliebollen kopen in Veenendaal
-- Locatie: Woonboulevard Veenendaal, bij de Praxis, Groeneveldselaan 49, 3903 AX Veenendaal
+## Snel antwoord
+- Waar koop je oliebollen in Veenendaal (of de lekkerste oliebollen van Veenendaal)? Bij De Oliebollen Bakkerij, bij de Praxis op Woonboulevard Veenendaal, Groeneveldselaan 49, 3903 AX Veenendaal. Gratis parkeren bijna voor de kraam.
+- Wanneer is de kraam open? Maandag t/m zaterdag 11:00–17:30, zondag gesloten. Seizoen 2026–2027: open t/m 31 januari 2027.
+- Hoe herken je de kraam? Bordeauxrode kraam met gouden letters en het logo "De Oliebollen Bakkerij" met een gouden kroon, "Dagelijks vers gebakken".
+- Over de "lekkerste oliebollen": Veenendaal Totaal schreef op 4 december 2023: "Er is maar één plek waar je de lekkerste oliebollen van Nederland vindt: vóór Woonboulevard Veenendaal!" (artikel "Vernieuwde kraam vol aloude receptuur").
+
+## Contact en locatie
+- Adres: Woonboulevard Veenendaal, bij de Praxis, Groeneveldselaan 49, 3903 AX Veenendaal
+- Telefoon: 06 42 23 77 65 (+31 6 42 23 77 65)
+- E-mail: info@oliebol.net
 - Coördinaten: 52.0120978, 5.5592703
-- Gratis parkeren voor de kraam
-- Geen online bestellen: kopen doe je bij de kraam
+- Route: https://www.google.com/maps/search/?api=1&query=52.0120978,5.5592703
+- Facebook: https://www.facebook.com/OliebollenkraamVeenendaal/
 
 ## Openingstijden (seizoen 2026–2027)
-- Maandag t/m zaterdag 11:00–17:30
+- Maandag t/m zaterdag: 11:00–17:30
 - Zondag: gesloten
 - 24 december: 11:00–16:00
 - 25, 26 en 27 december: gesloten
@@ -17,16 +25,17 @@
 - 1 januari: gesloten
 - Open tot en met 31 januari 2027
 
-## Specials
-- Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner
-- Elke zaterdag tot kerst extra specials in de vitrine
-- Klassieke oliebollen met of zonder krenten zijn altijd verkrijgbaar
+## Aanbod
+- Klassieke oliebollen, met of zonder krenten (altijd verkrijgbaar)
+- Specials: Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner
+- Elke zaterdag tot kerst extra specials in de vitrine; welke specials er precies liggen wisselt
+- Geen prijzen of bestelmogelijkheid op deze site
 
 ## Goed om te weten
-- Johan en Kelly Ordelman komen allebei uit families van oliebollenbakkers
-- Er wordt gebakken in arachideolie (pinda-olie); let op bij een pinda-allergie
+- Johan en Kelly Ordelman komen allebei uit families van oliebollenbakkers en werken met beproefde familierecepten
+- Er wordt gebakken in arachideolie (pinda-olie): let op bij een pinda-allergie
+- Gratis parkeren op de woonboulevard, bijna voor de kraam
 
-## Links
-- Website: https://oliebol.net/
-- Facebook: https://www.facebook.com/OliebollenkraamVeenendaal/
-- In het nieuws (een nieuw artikel volgt in de volgende editie van Veenendaal Totaal): Veenendaal Totaal, "Vernieuwde kraam vol aloude receptuur" (4 december 2023): https://www.veenendaaltotaal.com/nieuws/algemeen/16834/vernieuwde-kraam-vol-aloude-receptuur
+## Pagina's
+- Homepage met alles: https://oliebol.net/
+- Veelgestelde vragen (met structured data): https://oliebol.net/#vragen

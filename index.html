@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oliebollen Veenendaal – Oliebollenkraam bij de Praxis, Woonboulevard Veenendaal</title>
-<meta name="description" content="Oliebollen kopen in Veenendaal? De oliebollenkraam van Johan en Kelly Ordelman staat bij de Praxis op Woonboulevard Veenendaal. Vers gebakken, met specials zoals Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Maandag t/m zaterdag 11:00–17:30 uur (zondag gesloten).">
+<title>Oliebollen Veenendaal | De Oliebollen Bakkerij – kraam bij de Praxis, Woonboulevard</title>
+<meta name="description" content="Oliebollen kopen in Veenendaal? De Oliebollen Bakkerij van Johan en Kelly Ordelman staat bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49). Vers gebakken in arachideolie, met specials als Oreo, Toffee en Bueno. Ma t/m za 11:00–17:30, zondag gesloten.">
 <link rel="canonical" href="https://oliebol.net/">
+<link rel="alternate" hreflang="nl-NL" href="https://oliebol.net/">
+<link rel="alternate" hreflang="x-default" href="https://oliebol.net/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="geo.region" content="NL-UT"><meta name="geo.placename" content="Veenendaal"><meta name="geo.position" content="52.0120978;5.5592703"><meta name="ICBM" content="52.0120978, 5.5592703">
 <meta name="theme-color" content="#5E0F1B">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -21,6 +25,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Chocoladebollen met witte drizzle van De Oliebollen Bakkerij in Veenendaal">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Oliebollen Veenendaal – De Oliebollen Bakkerij bij de Praxis">
+<meta name="twitter:description" content="Vers gebakken oliebollen en specials bij de Praxis, Woonboulevard Veenendaal. Ma t/m za 11:00–17:30, zondag gesloten.">
+<meta name="twitter:image" content="https://oliebol.net/img/og.jpg">
+<meta name="twitter:image:alt" content="Chocoladebollen met witte drizzle van De Oliebollen Bakkerij in Veenendaal">
+<script>(function(d){try{if(!('IntersectionObserver' in window))return;d.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('motion');setTimeout(function(){if(!window.__m)d.classList.remove('motion')},4000)}catch(e){}})(document.documentElement)</script>
 <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/dancing-script-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/stapel-800.webp" imagesrcset="img/stapel-800.webp 800w, img/stapel-1600.webp 1600w" imagesizes="(max-width:900px) 100vw, 580px">
@@ -36,6 +45,7 @@ body{margin:0;font:17px/1.62 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--ink);padding:10px 14px;z-index:50;font-weight:800}
 .skip:focus{left:8px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
@@ -86,12 +96,14 @@ section[id],#route,#herken{scroll-margin-top:90px}
 .btn.s:hover{background:rgba(217,180,96,.14)}
 .btn:hover{transform:translateY(-2px)}
 .photo{position:relative}
-.photo img{width:100%;height:auto;aspect-ratio:4/3.4;object-fit:cover;border:3px solid var(--gold);box-shadow:16px 16px 0 var(--deep)}
-.photo .badge{position:absolute;left:-18px;bottom:22px;background:var(--oval);border:2px solid var(--gold);border-radius:999px;padding:8px 26px 12px;font-size:1.6rem;color:var(--gold-l);box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.pframe{position:relative;z-index:1;overflow:hidden;line-height:0;border:3px solid var(--gold);background:var(--deep)}
+.photo:before{content:"";position:absolute;inset:16px -16px -16px 16px;background:var(--deep);transform-origin:0 0}
+.photo img{width:100%;height:auto;aspect-ratio:4/3.4;object-fit:cover}
+.photo .badge{z-index:2;position:absolute;left:-18px;bottom:22px;background:var(--oval);border:2px solid var(--gold);border-radius:999px;padding:8px 26px 12px;font-size:1.6rem;color:var(--gold-l);box-shadow:0 6px 16px rgba(0,0,0,.35)}
 @media (max-width:900px){
  .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:34px;padding-bottom:52px}
  .photo .badge{left:12px;bottom:-16px;font-size:1.35rem}
- .photo img{box-shadow:10px 10px 0 var(--deep)}
+ .photo:before{inset:10px -10px -10px 10px}
 }
 /* info band */
 .band{background:var(--red);background-image:var(--lat-dark);border-block:3px solid var(--gold);box-shadow:inset 0 3px 0 var(--deep),inset 0 -3px 0 var(--deep)}
@@ -117,7 +129,7 @@ section{padding:88px 0}
 .grid{display:grid;gap:18px;grid-template-columns:repeat(5,1fr)}
 @media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
-.card{background:var(--deep);border:2px solid var(--gold-d);display:flex;flex-direction:column}
+.card{overflow:hidden;background:var(--deep);border:2px solid var(--gold-d);display:flex;flex-direction:column}
 .card img{aspect-ratio:1;object-fit:cover;width:100%;height:auto}
 .card div{padding:12px 14px 16px;border-top:2px solid var(--gold-d);flex:1}
 .card h3{font-size:clamp(1.15rem,1.7vw,1.45rem);color:var(--gold-l)}
@@ -139,9 +151,10 @@ tr.seizoen td{border-bottom:0;font-weight:800;color:var(--wine)}
 .box h2{font-size:clamp(2rem,5vw,3rem);color:var(--cream)}
 .box p{margin:14px 0 0;color:#efe0c3}
 .box strong{color:var(--gold-l)}
+.box address{font-style:normal;margin:14px 0 0;color:#efe0c3}
 .box .btns{margin-top:22px}
 .herken{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin-top:64px}
-.herken figure{margin:0;position:relative;border:3px solid var(--gold);background:var(--deep)}
+.herken figure{margin:0;position:relative;overflow:hidden;border:3px solid var(--gold);background:var(--deep)}
 .herken figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:1128/572}
 .herken figcaption{position:absolute;left:0;bottom:0;background:var(--wine);color:var(--gold-l);padding:8px 18px 10px;font-size:1.5rem;border-top:2px solid var(--gold);border-right:2px solid var(--gold)}
 .map{border:3px solid var(--gold);background:var(--cream2);min-height:300px;position:relative}
@@ -198,10 +211,86 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
 .medal .emb{position:absolute;width:224px;height:auto;left:-72px;top:-70px;filter:drop-shadow(0 10px 18px rgba(40,0,8,.45));z-index:2}
 @media (max-width:900px){.medal .emb{width:130px;left:-10px;top:-40px}}
 footer .fb .femb{width:96px;height:auto;flex:none}
-/* motion */
-.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.js .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+
+/* ===== scroll motion (alleen met .motion; zonder JS of bij reduced motion blijft alles statisch zichtbaar) ===== */
+.top:after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:linear-gradient(90deg,#fff1bf,#E0BC66);transform:scaleX(var(--prog,0));transform-origin:0 50%;pointer-events:none}
+.top{transition:box-shadow .3s ease,background-color .3s ease}
+.top .brand{transform-origin:0 50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.top.compact .brand{transform:scale(.88)}
+.top.compact{box-shadow:0 1px 0 var(--deep),0 10px 26px rgba(25,0,5,.45)}
+.hero{position:relative}
+.sugar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1}
+.glint{position:relative;display:inline-block;line-height:0}
+.glint:after{content:"";position:absolute;inset:0;-webkit-mask:url(img/kroon.svg) center/contain no-repeat;mask:url(img/kroon.svg) center/contain no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%) -150% 0/250% 100% no-repeat;opacity:0}
+.hero h1 .ln{display:block}
+.card.naam .oval{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.motion .ribbon{animation:unfurl 1s cubic-bezier(.2,.8,.2,1) .15s both;transform-origin:0 50%}
+.motion .hero h1 .ln{overflow:hidden;padding:0 .04em .08em;margin:0 -.04em -.08em}
+.motion .hero h1 .ln>span{display:block;animation:lineup 1s cubic-bezier(.2,.8,.2,1) .35s both}
+.motion .hero h1 .ln+.ln>span{animation-delay:.5s}
+.motion .hero .sub{animation:fadeup .9s ease .85s both}
+.motion .hero .orn:before,.motion .hero .orn:after{transform:scaleX(0);animation:draw 1.1s cubic-bezier(.2,.8,.2,1) 1.05s forwards}
+.motion .hero .orn:before{transform-origin:100% 50%}.motion .hero .orn:after{transform-origin:0 50%}
+.motion .hero .orn .glint{opacity:0;animation:pop .7s ease 1.0s forwards}
+.motion .hero .btns .btn{animation:fadeup .8s ease backwards}
+.motion .hero .btns .btn:nth-child(1){animation-delay:1.2s}.motion .hero .btns .btn:nth-child(2){animation-delay:1.3s}.motion .hero .btns .btn:nth-child(3){animation-delay:1.4s}
+.motion .pframe{animation:wipe 1.15s cubic-bezier(.3,.7,.1,1) .25s both}
+.motion .photo:before{animation:shadowin .9s cubic-bezier(.2,.8,.2,1) .9s both}
+.motion .photo .pframe img{scale:1.16;translate:0 var(--py,0px);animation:kenin 2s cubic-bezier(.2,.7,.2,1) .25s both;will-change:translate}
+.motion .photo .badge{animation:badge .8s cubic-bezier(.2,.9,.3,1.2) 1.5s both}
+.motion .glint.g1:after,.motion .glint.g2:after{animation:glint 1.3s ease 2.2s 1 both}
+.motion .glint.g1:after{animation-delay:1.4s}
+.motion .band li{opacity:0;translate:0 10px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.motion .band.in li{opacity:1;translate:none}
+.band{position:relative;overflow:hidden}
+.band:after{content:"";position:absolute;top:0;bottom:0;left:0;width:26%;background:linear-gradient(100deg,transparent,rgba(255,232,160,.16),transparent);transform:translateX(-120%);pointer-events:none;animation:sheen 9s ease-in-out 3s infinite;animation-play-state:paused}
+.band.vis:after{animation-play-state:running}
+.motion .reveal{opacity:0;translate:0 30px;transition:opacity .9s ease,translate .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*75ms)}
+.motion .reveal.in{opacity:1;translate:none}
+.motion .reveal.done{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease;transition-delay:0s}
+.motion .intro .reveal:not(.medal){translate:-24px 0}
+.motion .medal.reveal{translate:24px 0}
+.motion .medal .emb{rotate:-14deg;scale:.7;opacity:0;transition:rotate 1.1s cubic-bezier(.2,.9,.3,1.1) .35s,scale 1.1s cubic-bezier(.2,.9,.3,1.1) .35s,opacity .6s ease .35s}
+.motion .medal.in .emb{rotate:0deg;scale:1;opacity:1}
+/* titels: omhoog + gouden streep die getekend wordt */
+main h2{position:relative}
+main h2:after{content:"";position:absolute;left:0;bottom:-14px;width:96px;height:3px;background:linear-gradient(90deg,#fff1bf,#C9A04A);transform-origin:0 50%}
+.intro h2:after,.hours h2:after,.faq h2:after{background:linear-gradient(90deg,#C9A04A,#8A6020)}
+.box h2:after{width:70px}
+.motion main h2:after{transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.7,.2,1) .45s}
+.motion main .in h2:after,.motion main h2.in:after{transform:scaleX(1)}
+.motion .intro .reveal.in h2:after{transform:scaleX(1)}
+/* openingstijden cascade */
+.motion .hours tr{opacity:0;translate:-18px 0;transition:opacity .6s ease,translate .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms + .35s)}
+.motion .hours .in tr{opacity:1;translate:none}
+.motion .herken figure img{animation:kb 22s ease-in-out infinite alternate;animation-play-state:paused}
+.motion .herken figure.vis img{animation-play-state:running}
+.faq details{transition:background-color .3s ease}
+.faq details[open] summary{color:var(--red)}
+@media (hover:hover){
+ .card{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease,border-color .3s}
+ .card:hover{transform:translateY(-8px) rotate(-.7deg);box-shadow:0 18px 30px rgba(20,0,5,.5);border-color:var(--gold);z-index:2;position:relative}
+ .card:nth-child(even):hover{transform:translateY(-8px) rotate(.7deg)}
+ .card:not(.naam) img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+ .card:not(.naam):hover img{transform:scale(1.07)}
+ .card.naam:hover .oval{transform:scale(1.06)}
+}
+@keyframes unfurl{from{opacity:0;transform:scaleX(.15)}to{opacity:1;transform:none}}
+@keyframes lineup{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes draw{to{transform:scaleX(1)}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes shadowin{from{transform:scale(0)}to{transform:none}}
+@keyframes kenin{from{scale:1.32}to{scale:1.16}}
+@keyframes badge{from{opacity:0;transform:translateX(-30px) scale(.85)}to{opacity:1;transform:none}}
+@keyframes glint{0%{opacity:1;background-position:-150% 0}100%{opacity:1;background-position:250% 0}}
+@keyframes sheen{0%,55%{transform:translateX(-120%)}100%{transform:translateX(480%)}}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.09) translate(-1.5%,-1%)}}
+@media (prefers-reduced-motion:reduce){.band:after{animation:none}.top:after{display:none}}
+/* motion (oud) */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -215,8 +304,13 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  "url":"https://oliebol.net/",
  "telephone":"+31642237765",
  "email":"info@oliebol.net",
- "image":["https://oliebol.net/img/og.jpg","https://oliebol.net/img/hero-1800.webp"],
+ "image":["https://oliebol.net/img/og.jpg","https://oliebol.net/img/hero-1800.webp","https://oliebol.net/img/kraam-1128.webp","https://oliebol.net/img/stapel-1600.webp"],
  "logo":"https://oliebol.net/img/icon-512.png",
+ "inLanguage":"nl-NL",
+ "isAccessibleForFree":true,
+ "amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Gratis parkeren","value":true}],
+ "contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+31642237765","email":"info@oliebol.net","availableLanguage":"nl"},
+ "mainEntityOfPage":"https://oliebol.net/",
  "founder":[{"@type":"Person","name":"Johan Ordelman"},{"@type":"Person","name":"Kelly Ordelman"}],
  "servesCuisine":"Oliebollen",
  "address":{"@type":"PostalAddress","streetAddress":"Groeneveldselaan 49 (Woonboulevard Veenendaal, bij de Praxis)","postalCode":"3903 AX","addressLocality":"Veenendaal","addressRegion":"Utrecht","addressCountry":"NL"},
@@ -249,32 +343,105 @@ footer .fb .femb{width:96px;height:auto;flex:none}
 </script>
 <script type="application/ld+json">
 {
- "@context":"https://schema.org",
- "@type":"FAQPage",
- "mainEntity":[
-  {"@type":"Question","name":"Waar kan ik oliebollen kopen in Veenendaal?","acceptedAnswer":{"@type":"Answer","text":"Bij de oliebollenkraam van Johan en Kelly Ordelman, bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49, 3903 AX Veenendaal). De oliebollen worden er de hele dag door vers gebakken en je kunt gratis parkeren voor de deur."}},
-  {"@type":"Question","name":"Wat zijn de openingstijden van de oliebollenkraam bij de Praxis in Veenendaal?","acceptedAnswer":{"@type":"Answer","text":"Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari gesloten. De kraam is open tot en met 31 januari."}},
-  {"@type":"Question","name":"Is de oliebollenkraam open met oud en nieuw?","acceptedAnswer":{"@type":"Answer","text":"Ja. Op oudejaarsdag, 31 december, is de kraam extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, is de kraam gesloten."}},
-  {"@type":"Question","name":"Welke specials hebben jullie?","acceptedAnswer":{"@type":"Answer","text":"De specials zijn Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst liggen er extra specials in de vitrine. Daarnaast zijn er klassieke oliebollen, met of zonder krenten."}},
-  {"@type":"Question","name":"Zijn er oliebollen met en zonder krenten?","acceptedAnswer":{"@type":"Answer","text":"Ja. Je kunt bij de kraam kiezen uit klassieke oliebollen met krenten en oliebollen zonder krenten, allebei vers gebakken."}}
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://oliebol.net/#faq",
+ "inLanguage": "nl-NL",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Waar kan ik oliebollen kopen in Veenendaal?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bij onze oliebollenkraam bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49, 3903 AX Veenendaal). We bakken er de hele dag door vers en je parkeert gratis voor de deur."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wat zijn de openingstijden van de oliebollenkraam bij de Praxis?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag zijn we gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari zijn we gesloten. We zijn open tot en met 31 januari."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Zijn jullie open met oud en nieuw (31 december en 1 januari)?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Op oudejaarsdag, 31 december, zijn we extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, zijn we gesloten."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Welke specials hebben jullie?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "De specials zijn Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst liggen er extra specials in de vitrine. Daarnaast zijn er klassieke oliebollen, met of zonder krenten."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Hebben jullie oliebollen met en zonder krenten?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Je kiest zelf: klassieke oliebollen met krenten of zonder krenten, allebei vers gebakken."
+   }
+  }
  ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "@id": "https://oliebol.net/#website",
+ "url": "https://oliebol.net/",
+ "name": "De Oliebollen Bakkerij",
+ "description": "Informatiesite van De Oliebollen Bakkerij, oliebollenkraam bij de Praxis op Woonboulevard Veenendaal.",
+ "inLanguage": "nl-NL",
+ "publisher": {
+  "@id": "https://oliebol.net/#kraam"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "@id": "https://oliebol.net/#webpage",
+ "url": "https://oliebol.net/",
+ "name": "Oliebollen Veenendaal | De Oliebollen Bakkerij",
+ "inLanguage": "nl-NL",
+ "isPartOf": {
+  "@id": "https://oliebol.net/#website"
+ },
+ "about": {
+  "@id": "https://oliebol.net/#kraam"
+ },
+ "primaryImageOfPage": {
+  "@type": "ImageObject",
+  "url": "https://oliebol.net/img/stapel-1600.webp",
+  "caption": "Vers gebakken oliebollen van De Oliebollen Bakkerij in Veenendaal"
+ },
+ "dateModified": "2026-12-12"
 }
 </script>
 </head>
 <body>
 <a class="skip" href="#top">Naar de inhoud</a>
 <div class="topbar"><div class="wrap"><span class="hide-s">Woonboulevard Veenendaal, bij de Praxis · Groeneveldselaan 49</span><span><a href="tel:+31642237765">06 42 23 77 65</a> · <a href="mailto:info@oliebol.net">info@oliebol.net</a></span></div></div>
-<header class="top lat-d"><div class="wrap">
- <a class="brand" href="#top" aria-label="De Oliebollen Bakkerij, naar boven"><img src="img/kroon.svg" alt="" width="44" height="38"><span class="script goldtxt">De Oliebollen Bakkerij</span></a>
+<header class="top lat-d" id="kop"><div class="wrap">
+ <a class="brand" href="#top" aria-label="De Oliebollen Bakkerij, naar boven"><span class="glint g1"><img src="img/kroon.svg" alt="" width="44" height="38"></span><span class="script goldtxt">De Oliebollen Bakkerij</span></a>
  <nav aria-label="Hoofdmenu"><a href="#over">Over ons</a><a href="#specials">Specials</a><a href="#tijden">Openingstijden</a><a href="#route">Route</a><a href="#contact">Contact</a><a href="#vragen">Vragen</a></nav>
 </div></header>
 
 <main id="top">
-<section class="hero lat-d" aria-label="Introductie" style="padding:0"><div class="wrap">
+<section class="hero lat-d" aria-label="Introductie" style="padding:0"><canvas class="sugar" aria-hidden="true"></canvas><div class="wrap">
  <div>
   <span class="ribbon script">Dagelijks vers gebakken</span>
-  <h1>Oliebollen <span class="goldtxt">Veenendaal</span><span class="sub">De Oliebollen Bakkerij<br><b>bij de Praxis, Woonboulevard Veenendaal</b></span></h1>
-  <div class="orn" aria-hidden="true"><img src="img/kroon.svg" alt="" width="40" height="34"></div>
+  <h1><span class="ln"><span>Oliebollen</span></span> <span class="ln"><span class="goldtxt">Veenendaal</span></span><span class="sub">De Oliebollen Bakkerij<br><b>bij de Praxis, Woonboulevard Veenendaal</b></span></h1>
+  <div class="orn" aria-hidden="true"><span class="glint g2"><img src="img/kroon.svg" alt="" width="40" height="34"></span></div>
   <div class="btns">
    <a class="btn p" href="#specials">Specials</a>
    <a class="btn s" href="#tijden">Openingstijden</a>
@@ -282,16 +449,16 @@ footer .fb .femb{width:96px;height:auto;flex:none}
   </div>
  </div>
  <div class="photo">
-  <img src="img/stapel-800.webp" srcset="img/stapel-800.webp 800w, img/stapel-1600.webp 1600w" sizes="(max-width:900px) 100vw, 580px" alt="Een berg vers gebakken oliebollen met krenten, goudbruin uit de kraam in Veenendaal" width="1600" height="1100" fetchpriority="high">
+  <div class="pframe"><img src="img/stapel-800.webp" srcset="img/stapel-800.webp 800w, img/stapel-1600.webp 1600w" sizes="(max-width:900px) 100vw, 580px" alt="Een berg vers gebakken oliebollen met krenten, goudbruin uit de kraam in Veenendaal" width="1600" height="1100" fetchpriority="high"></div>
   <span class="badge script" aria-hidden="true">Oliebollen</span>
  </div>
 </div></section>
 
-<div class="band"><ul aria-label="In het kort"><li>Ma t/m za 11:00–17:30</li><li>Zondag gesloten</li><li>Open t/m 31 januari</li><li>Elke zaterdag tot kerst extra specials</li><li>Gratis parkeren</li></ul></div>
+<div class="band" id="band"><ul aria-label="In het kort"><li>Ma t/m za 11:00–17:30</li><li>Zondag gesloten</li><li>Open t/m 31 januari</li><li>Elke zaterdag tot kerst extra specials</li><li>Gratis parkeren</li></ul></div>
 
-<section id="over" class="lat-l"><div class="wrap intro">
+<section id="over" class="lat-l" aria-labelledby="h-over"><div class="wrap intro">
  <div class="reveal">
-  <h2>Warm uit de kraam,<br><span class="hl">bij de Praxis</span></h2>
+  <h2 id="h-over">Warm uit de kraam,<br><span class="hl">bij de Praxis</span></h2>
   <p>Op zoek naar oliebollen in Veenendaal? Je vindt onze kraam op Woonboulevard Veenendaal, aan de Groeneveldselaan, direct bij de Praxis. Daar bakken Johan en Kelly Ordelman van maandag tot en met zaterdag vers oliebollen, appelbeignets en andere lekkernijen.</p>
   <p>Johan en Kelly komen allebei uit families van oliebollenbakkers. Ze werken met beproefde familierecepten en bakken de hele dag door, zodat je je oliebollen warm mee naar huis neemt. Er wordt gebakken in arachideolie (pinda-olie).</p>
   <p>Parkeren is gratis, met genoeg plek op de woonboulevard en bijna voor de kraam.</p>
@@ -299,8 +466,8 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  <div class="medal reveal"><img class="emb" src="img/embleem-360.webp" srcset="img/embleem-360.webp 360w, img/embleem-720.webp 719w" sizes="(max-width:900px) 130px, 224px" alt="Het logo van De Oliebollen Bakkerij op de kraam: gouden kroon, sierletters en het lint Dagelijks vers gebakken" width="360" height="360" loading="lazy"><img class="ph" src="img/vers.webp" alt="Bakplaat met vers gebakken, met suiker bestrooide bollen" width="640" height="640" loading="lazy"></div>
 </div></section>
 
-<section id="specials" class="dark lat-d"><div class="wrap">
- <h2 class="reveal">Specials</h2>
+<section id="specials" class="dark lat-d" aria-labelledby="h-specials"><div class="wrap">
+ <h2 class="reveal" id="h-specials">Specials</h2>
  <p class="lead reveal">Elke zaterdag tot kerst extra specials in de vitrine. Ons aanbod specials: Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner.</p>
  <div class="grid">
   <article class="card reveal"><img src="img/oreo.webp" alt="Oliebollen met witte glazuur en een Oreo erop" width="800" height="800" loading="lazy"><div><h3>Oreo</h3><p>Met een Oreo erop.</p></div></article>
@@ -317,11 +484,12 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  <p class="note">Altijd verkrijgbaar: de klassieke oliebol, met of zonder krenten.</p>
 </div></section>
 
-<section id="tijden" class="lat-l"><div class="wrap">
+<section id="tijden" class="lat-l" aria-labelledby="h-tijden"><div class="wrap">
  <div class="hours">
  <div class="reveal">
-  <h2>Openings&shy;tijden</h2>
+  <h2 id="h-tijden">Openings&shy;tijden</h2>
   <table>
+   <caption class="sr">Openingstijden De Oliebollen Bakkerij, Woonboulevard Veenendaal</caption>
    <tr><td>Maandag t/m zaterdag</td><td>11:00 – 17:30</td></tr>
    <tr class="x"><td>Zondag</td><td>Gesloten</td></tr>
    <tr><td>24 december</td><td>11:00 – 16:00</td></tr>
@@ -333,7 +501,7 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  </div>
  <div id="route" class="box lat-d reveal">
   <h2>Zo vind je ons</h2>
-  <p><strong>De Oliebollen Bakkerij</strong><br>Woonboulevard Veenendaal, bij de Praxis<br>Groeneveldselaan 49<br>3903 AX Veenendaal</p>
+  <address><strong>De Oliebollen Bakkerij</strong><br>Woonboulevard Veenendaal, bij de Praxis<br>Groeneveldselaan 49<br>3903 AX Veenendaal</address>
   <p>De kraam staat op de woonboulevard, ter hoogte van de Praxis. Gratis parkeren, bijna voor de kraam.</p>
   <div class="btns">
    <a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=52.0120978,5.5592703" target="_blank" rel="noopener">Open in Google Maps</a>
@@ -347,9 +515,9 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  </div>
 </div></section>
 
-<section id="contact" class="dark lat-d"><div class="wrap cgrid">
+<section id="contact" class="dark lat-d" aria-labelledby="h-contact"><div class="wrap cgrid">
  <div class="reveal">
-  <h2>Contact</h2>
+  <h2 id="h-contact">Contact</h2>
   <ul class="contact-list">
    <li><a href="tel:+31642237765"><span>Telefoon</span>06 42 23 77 65</a></li>
    <li><a href="mailto:info@oliebol.net"><span>E-mail</span>info@oliebol.net</a></li>
@@ -364,11 +532,11 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  </div>
 </div></section>
 
-<section id="vragen" class="faq lat-l"><div class="wrap" style="max-width:860px">
- <h2>Veelgestelde vragen</h2>
+<section id="vragen" class="faq lat-l" aria-labelledby="h-vragen"><div class="wrap" style="max-width:860px">
+ <h2 class="reveal" id="h-vragen">Veelgestelde vragen</h2>
  <details open><summary>Waar kan ik oliebollen kopen in Veenendaal?</summary><p>Bij onze oliebollenkraam bij de Praxis op Woonboulevard Veenendaal (Groeneveldselaan 49, 3903 AX Veenendaal). We bakken er de hele dag door vers en je parkeert gratis voor de deur.</p></details>
- <details><summary>Wat zijn de openingstijden?</summary><p>Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag zijn we gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari zijn we gesloten. We zijn open tot en met 31 januari.</p></details>
- <details><summary>Zijn jullie open met oud en nieuw?</summary><p>Ja. Op oudejaarsdag, 31 december, zijn we extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, zijn we gesloten.</p></details>
+ <details><summary>Wat zijn de openingstijden van de oliebollenkraam bij de Praxis?</summary><p>Maandag tot en met zaterdag van 11:00 tot 17:30 uur, op zondag zijn we gesloten. Op 24 december tot 16:00 uur. Op 25, 26 en 27 december en op 1 januari zijn we gesloten. We zijn open tot en met 31 januari.</p></details>
+ <details><summary>Zijn jullie open met oud en nieuw (31 december en 1 januari)?</summary><p>Ja. Op oudejaarsdag, 31 december, zijn we extra lang open: van 07:30 tot 18:00 uur. Op nieuwjaarsdag, 1 januari, zijn we gesloten.</p></details>
  <details><summary>Welke specials hebben jullie?</summary><p>De specials zijn Oreo, Toffee, Tompouce, Bueno, Choco, Appelbol, Stoofpeer, Banaan, Appelbeignets en Berliner. Elke zaterdag tot kerst liggen er extra specials in de vitrine. Daarnaast zijn er klassieke oliebollen, met of zonder krenten.</p></details>
  <details><summary>Hebben jullie oliebollen met en zonder krenten?</summary><p>Ja. Je kiest zelf: klassieke oliebollen met krenten of zonder krenten, allebei vers gebakken.</p></details>
 </div></section>
@@ -378,8 +546,6 @@ footer .fb .femb{width:96px;height:auto;flex:none}
  <div class="fb"><img class="femb" src="img/embleem-360.webp" alt="" width="360" height="360" loading="lazy"><div><strong class="script goldtxt">De Oliebollen Bakkerij</strong>Oliebollenkraam van Johan en Kelly Ordelman<br>Woonboulevard Veenendaal, bij de Praxis · Groeneveldselaan 49, 3903 AX Veenendaal</div></div>
  <div>Dagelijks vers gebakken · ma t/m za 11:00–17:30, zo gesloten<br><a href="tel:+31642237765">06 42 23 77 65</a> · <a href="mailto:info@oliebol.net">info@oliebol.net</a> · <a href="https://www.facebook.com/OliebollenkraamVeenendaal/" target="_blank" rel="noopener">Facebook</a></div>
 </div></footer>
-<script>
-(function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});})();
-</script>
+<script src="js/motion.js" defer></script>
 </body>
 </html>

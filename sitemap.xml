@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://oliebol.net/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://oliebol.net/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://oliebol.net/img/stapel-1600.webp</image:loc><image:title>Vers gebakken oliebollen van De Oliebollen Bakkerij in Veenendaal</image:title></image:image>
+    <image:image><image:loc>https://oliebol.net/img/kraam-1128.webp</image:loc><image:title>De oliebollenkraam van De Oliebollen Bakkerij bij de Praxis, Woonboulevard Veenendaal</image:title></image:image>
+  </url>
 </urlset>
