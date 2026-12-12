@@ -289,6 +289,13 @@ main h2:after{content:"";position:absolute;left:0;bottom:-14px;width:96px;height
 @keyframes sheen{0%,55%{transform:translateX(-120%)}100%{transform:translateX(480%)}}
 @keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.09) translate(-1.5%,-1%)}}
 @media (prefers-reduced-motion:reduce){.band:after{animation:none}.top:after{display:none}}
+
+.groep{margin:44px 0 0;position:relative;border:3px solid var(--gold);background:var(--deep);overflow:hidden}
+.groep img{width:100%;height:auto;aspect-ratio:1400/1160;object-fit:cover}
+.groep figcaption{position:absolute;left:0;bottom:0;display:flex;flex-direction:column;gap:2px;background:var(--wine);color:#f3e6c8;padding:10px 22px 14px;border-top:2px solid var(--gold);border-right:2px solid var(--gold)}
+.groep figcaption .script{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--gold-l);line-height:1.1}
+.groep figcaption span:last-child{font-size:.92rem}
+@media (max-width:600px){.groep{margin-top:32px}.groep figcaption{padding:8px 14px 10px}.groep figcaption span:last-child{font-size:.8rem}}
 /* motion (oud) */
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -472,16 +479,17 @@ main h2:after{content:"";position:absolute;left:0;bottom:-14px;width:96px;height
  <div class="grid">
   <article class="card reveal"><img src="img/oreo.webp" alt="Oliebollen met witte glazuur en een Oreo erop" width="800" height="800" loading="lazy"><div><h3>Oreo</h3><p>Met een Oreo erop.</p></div></article>
   <article class="card reveal"><img src="img/toffee.webp" alt="Oliebollen met toffeeglazuur en een toffee erop" width="800" height="800" loading="lazy"><div><h3>Toffee</h3></div></article>
-  <article class="card naam reveal"><div class="oval"><h3 class="goldtxt">Tompouce</h3></div></article>
+  <article class="card reveal"><img src="img/tompouce-400.webp" srcset="img/tompouce-400.webp 400w, img/tompouce-800.webp 800w" sizes="(max-width:700px) 46vw, (max-width:1100px) 31vw, 220px" alt="Tompouce-bol met roze glazuur en gele room op een servet" width="800" height="800" loading="lazy"><div><h3>Tompouce</h3></div></article>
   <article class="card naam reveal"><div class="oval"><h3 class="goldtxt">Bueno</h3></div></article>
   <article class="card reveal"><img src="img/chocolade.webp" alt="Oliebollen met chocolade en een witte drizzle" width="800" height="800" loading="lazy"><div><h3>Choco</h3><p>Met een witte drizzle.</p></div></article>
-  <article class="card naam reveal"><div class="oval"><h3 class="goldtxt">Appelbol</h3></div></article>
-  <article class="card naam reveal"><div class="oval"><h3 class="goldtxt">Stoofpeer</h3></div></article>
+  <article class="card reveal"><img src="img/appelbol-400.webp" srcset="img/appelbol-400.webp 400w, img/appelbol-800.webp 800w" sizes="(max-width:700px) 46vw, (max-width:1100px) 31vw, 220px" alt="Ronde appelbol met een laagje kaneelsuiker op een servet" width="800" height="800" loading="lazy"><div><h3>Appelbol</h3></div></article>
+  <article class="card reveal"><img src="img/stoofpeer-400.webp" srcset="img/stoofpeer-400.webp 400w, img/stoofpeer-800.webp 800w" sizes="(max-width:700px) 46vw, (max-width:1100px) 31vw, 220px" alt="Ronde stoofpeerbol met een laagje kaneelsuiker op een servet" width="800" height="800" loading="lazy"><div><h3>Stoofpeer</h3></div></article>
   <article class="card reveal"><img src="img/banaan.webp" alt="Oliebollen met geel glazuur en een stukje banaan" width="800" height="800" loading="lazy"><div><h3>Banaan</h3><p>Met geel glazuur.</p></div></article>
   <article class="card reveal"><img src="img/appelbeignet.webp" alt="Bakplaat met vers gebakken appelbeignets met suiker" width="800" height="800" loading="lazy"><div><h3>Appelbeignets</h3></div></article>
   <article class="card reveal"><img src="img/berliner.webp" alt="Berliner bollen met gele room en poedersuiker in de vitrine" width="800" height="800" loading="lazy"><div><h3>Berliner</h3><p>Met gele room.</p></div></article>
  </div>
  <p class="note">Altijd verkrijgbaar: de klassieke oliebol, met of zonder krenten.</p>
+ <figure class="groep reveal"><img src="img/specials-groep-700.webp" srcset="img/specials-groep-700.webp 700w, img/specials-groep-1400.webp 1400w" sizes="(max-width:1200px) 100vw, 1152px" alt="Alle specials van De Oliebollen Bakkerij op een rij op servetten: onder meer Oreo, Choco, Banaan, Tompouce, Berliner, appelbol of stoofpeer en appelbeignet" width="1400" height="1160" loading="lazy"><figcaption><span class="script">Alle specials op een rij</span><span>Elke zaterdag tot kerst extra specials in de vitrine.</span></figcaption></figure>
 </div></section>
 
 <section id="tijden" class="lat-l" aria-labelledby="h-tijden"><div class="wrap">
