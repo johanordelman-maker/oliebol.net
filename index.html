@@ -28,7 +28,7 @@
 @font-face{font-family:"Anton";src:url(fonts/anton.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Dancing Script";src:url(fonts/dancing-script-700.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--wine:#5E0F1B;--deep:#3A0710;--red:#7E1524;--oval:#8E1A24;--gold:#D9B460;--gold-l:#F4E2A6;--gold-d:#A57C2E;--cream:#F7EDD6;--cream2:#EFE0BE;--ink:#2B0A0F;--muted:#5d4636;
---lat-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 0L44 22L22 44L0 22Z' fill='none' stroke='%23ffffff' stroke-opacity='.055' stroke-width='1.2'/%3E%3C/svg%3E");
+--lat-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='132'%3E%3Cpath d='M66 0L132 66L66 132L0 66Z' fill='none' stroke='%23200206' stroke-opacity='.55' stroke-width='1.6'/%3E%3Ccircle cx='66' cy='22' r='1.8' fill='%23200206' fill-opacity='.5'/%3E%3Ccircle cx='66' cy='110' r='1.8' fill='%23200206' fill-opacity='.5'/%3E%3C/svg%3E");
 --lat-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 0L44 22L22 44L0 22Z' fill='none' stroke='%23b08a4a' stroke-opacity='.22' stroke-width='1.2'/%3E%3C/svg%3E");
 --goldgrad:linear-gradient(180deg,#FBEDB8 0%,#E2C172 45%,#B98C38 80%,#9E7429 100%)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -44,7 +44,7 @@ h2{font-size:clamp(2.4rem,6vw,4.2rem)}
 h3{font-size:1.5rem}
 .script{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:700;text-transform:none;letter-spacing:0}
 .goldtxt{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.lat-d{background-color:var(--wine);background-image:var(--lat-dark)}
+.lat-d{background-color:var(--wine);background-image:var(--lat-dark),radial-gradient(ellipse at 50% 30%,#7a1525 0%,var(--wine) 70%)}
 .lat-l{background-color:var(--cream);background-image:var(--lat-light)}
 /* topbar + header */
 .topbar{background:var(--deep);color:#e9d7b0;font-size:.84rem}
@@ -54,14 +54,14 @@ h3{font-size:1.5rem}
 .top{position:sticky;top:0;z-index:20;color:#fff;border-bottom:3px solid var(--gold);box-shadow:0 1px 0 var(--deep),0 6px 18px rgba(30,0,6,.25)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
-.brand img{width:44px;height:36px}
+.brand img{width:44px;height:38px}
 .brand .script{font-size:1.85rem;filter:drop-shadow(0 1.5px 0 #2a0309)}
 .top nav{display:flex;gap:4px}
 .top nav a{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;font-size:.98rem;padding:8px 10px;color:#f3e6c8}
 .top nav a:hover{color:var(--gold-l)}
 @media (max-width:900px){
  .top .wrap{flex-direction:column;align-items:flex-start;height:auto;padding:10px 0 0;gap:4px}
- .brand{padding:0 20px}.brand .script{font-size:1.6rem}.brand img{width:38px;height:31px}
+ .brand{padding:0 20px}.brand .script{font-size:1.6rem}.brand img{width:38px;height:33px}
  .top nav{width:100%;overflow-x:auto;scrollbar-width:none;padding:0 12px 6px;-webkit-overflow-scrolling:touch}
  .top nav::-webkit-scrollbar{display:none}
  .top nav a{white-space:nowrap;font-size:.9rem;padding:8px 9px}
@@ -78,7 +78,7 @@ section[id],#route,#herken{scroll-margin-top:90px}
 .hero .sub b{font-weight:400;color:var(--gold-l)}
 .orn{display:flex;align-items:center;gap:14px;margin:26px 0 28px;max-width:440px}
 .orn:before,.orn:after{content:"";height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--gold) 30%,var(--gold) 70%,transparent)}
-.orn img{width:38px;height:31px}
+.orn img{width:40px;height:34px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:1.02rem;text-decoration:none;border:2px solid var(--gold);transition:transform .2s ease,background-color .2s ease,color .2s ease}
 .btn.p{background:var(--goldgrad);color:var(--ink);border-color:#E7CB7E}
@@ -190,6 +190,14 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
  .btn{padding:10px 14px;font-size:.92rem;min-height:46px}
  .hero h1{font-size:clamp(3.6rem,17vw,5rem)}
 }
+
+.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(217,180,96,.75) 8%,rgba(217,180,96,.75) 92%,transparent)}
+.hero:before{top:18px}.hero:after{bottom:18px}
+.ribbon{color:var(--gold-l);background:linear-gradient(180deg,#A81F31,#6E0E1C);box-shadow:inset 0 2px 0 var(--gold),inset 0 -2px 0 var(--gold)}
+.medal{position:relative}
+.medal .emb{position:absolute;width:224px;height:auto;left:-72px;top:-70px;filter:drop-shadow(0 10px 18px rgba(40,0,8,.45));z-index:2}
+@media (max-width:900px){.medal .emb{width:130px;left:-10px;top:-40px}}
+footer .fb .femb{width:96px;height:auto;flex:none}
 /* motion */
 .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .js .reveal.in{opacity:1;transform:none}
@@ -257,7 +265,7 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
 <a class="skip" href="#top">Naar de inhoud</a>
 <div class="topbar"><div class="wrap"><span class="hide-s">Woonboulevard Veenendaal, bij de Praxis · Groeneveldselaan 49</span><span><a href="tel:+31642237765">06 42 23 77 65</a> · <a href="mailto:info@oliebol.net">info@oliebol.net</a></span></div></div>
 <header class="top lat-d"><div class="wrap">
- <a class="brand" href="#top" aria-label="De Oliebollen Bakkerij, naar boven"><img src="img/kroon.svg" alt="" width="44" height="36"><span class="script goldtxt">De Oliebollen Bakkerij</span></a>
+ <a class="brand" href="#top" aria-label="De Oliebollen Bakkerij, naar boven"><img src="img/kroon.svg" alt="" width="44" height="38"><span class="script goldtxt">De Oliebollen Bakkerij</span></a>
  <nav aria-label="Hoofdmenu"><a href="#over">Over ons</a><a href="#specials">Specials</a><a href="#tijden">Openingstijden</a><a href="#route">Route</a><a href="#contact">Contact</a><a href="#vragen">Vragen</a></nav>
 </div></header>
 
@@ -266,7 +274,7 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
  <div>
   <span class="ribbon script">Dagelijks vers gebakken</span>
   <h1>Oliebollen <span class="goldtxt">Veenendaal</span><span class="sub">De Oliebollen Bakkerij<br><b>bij de Praxis, Woonboulevard Veenendaal</b></span></h1>
-  <div class="orn" aria-hidden="true"><img src="img/kroon.svg" alt="" width="38" height="31"></div>
+  <div class="orn" aria-hidden="true"><img src="img/kroon.svg" alt="" width="40" height="34"></div>
   <div class="btns">
    <a class="btn p" href="#specials">Specials</a>
    <a class="btn s" href="#tijden">Openingstijden</a>
@@ -288,7 +296,7 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
   <p>Johan en Kelly komen allebei uit families van oliebollenbakkers. Ze werken met beproefde familierecepten en bakken de hele dag door, zodat je je oliebollen warm mee naar huis neemt. Er wordt gebakken in arachideolie (pinda-olie).</p>
   <p>Parkeren is gratis, met genoeg plek op de woonboulevard en bijna voor de kraam.</p>
  </div>
- <img class="ph reveal" src="img/vers.webp" alt="Bakplaat met vers gebakken, met suiker bestrooide bollen" width="640" height="640" loading="lazy">
+ <div class="medal reveal"><img class="emb" src="img/embleem-360.webp" srcset="img/embleem-360.webp 360w, img/embleem-720.webp 719w" sizes="(max-width:900px) 130px, 224px" alt="Het logo van De Oliebollen Bakkerij op de kraam: gouden kroon, sierletters en het lint Dagelijks vers gebakken" width="360" height="360" loading="lazy"><img class="ph" src="img/vers.webp" alt="Bakplaat met vers gebakken, met suiker bestrooide bollen" width="640" height="640" loading="lazy"></div>
 </div></section>
 
 <section id="specials" class="dark lat-d"><div class="wrap">
@@ -367,7 +375,7 @@ footer strong{display:block;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
 </main>
 
 <footer><div class="wrap">
- <div class="fb"><img src="img/kroon.svg" alt="" width="48" height="39" loading="lazy"><div><strong class="script goldtxt">De Oliebollen Bakkerij</strong>Oliebollenkraam van Johan en Kelly Ordelman<br>Woonboulevard Veenendaal, bij de Praxis · Groeneveldselaan 49, 3903 AX Veenendaal</div></div>
+ <div class="fb"><img class="femb" src="img/embleem-360.webp" alt="" width="360" height="360" loading="lazy"><div><strong class="script goldtxt">De Oliebollen Bakkerij</strong>Oliebollenkraam van Johan en Kelly Ordelman<br>Woonboulevard Veenendaal, bij de Praxis · Groeneveldselaan 49, 3903 AX Veenendaal</div></div>
  <div>Dagelijks vers gebakken · ma t/m za 11:00–17:30, zo gesloten<br><a href="tel:+31642237765">06 42 23 77 65</a> · <a href="mailto:info@oliebol.net">info@oliebol.net</a> · <a href="https://www.facebook.com/OliebollenkraamVeenendaal/" target="_blank" rel="noopener">Facebook</a></div>
 </div></footer>
 <script>
