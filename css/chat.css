@@ -1,19 +1,32 @@
 /* Chatwidget oliebol.net – bordeaux/goud, geen tracking. */
-body{padding-bottom:88px}
+body{padding-bottom:104px}
 .ob-chat{--ob-wine:#5E0F1B;--ob-deep:#3A0710;--ob-gold:#D9B460;--ob-gold-l:#F4E2A6;--ob-cream:#F7EDD6;--ob-ink:#2B0A0F;--ob-muted:#5d4636;
 position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:80;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ob-ink);text-align:left}
 .ob-chat *{box-sizing:border-box}
 .ob-chat button,.ob-chat a,.ob-chat input{font:inherit}
 .ob-chat-head h2,.ob-chat-head p,.ob-chat-msg,.ob-chat-chip,.ob-chat-input{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-transform:none;letter-spacing:0;text-align:left}
 .ob-chat-wa,.ob-chat-tel,.ob-chat-send,.ob-chat-close,.ob-chat-fab{text-align:center}
-.ob-chat-fab{display:flex;align-items:center;justify-content:center;width:64px;height:64px;padding:0;border:3px solid var(--ob-gold);border-radius:50%;
-background:radial-gradient(circle at 35% 30%,#8E1A2B,var(--ob-wine) 62%,var(--ob-deep));color:var(--ob-gold-l);cursor:pointer;
+.ob-chat-fab{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;height:56px;padding:0 18px 0 14px;
+border:3px solid var(--ob-gold);border-radius:999px;background:var(--ob-wine);color:var(--ob-gold-l);cursor:pointer;
+font-weight:800;font-size:1rem;letter-spacing:.01em;white-space:nowrap;
 box-shadow:0 8px 22px rgba(30,0,6,.38),0 0 0 2px var(--ob-deep)}
-.ob-chat-fab img{width:40px;height:40px;pointer-events:none;border-radius:8px}
+.ob-chat-fab-icon{width:26px;height:26px;flex:none;display:block}
+.ob-chat-fab-short{display:none}
+.ob-chat-fab-x{display:none;font-size:1.7rem;line-height:1;font-weight:400}
+.ob-chat-online{position:absolute;top:4px;right:8px;width:12px;height:12px;border-radius:50%;background:#2fbf5b;border:2px solid var(--ob-gold-l);box-shadow:0 0 0 1px var(--ob-deep)}
+.ob-chat-fab{position:relative}
 .ob-chat-fab:hover{filter:brightness(1.08)}
+.ob-chat.is-open .ob-chat-fab{width:56px;height:56px;min-height:56px;padding:0;border-radius:50%}
+.ob-chat.is-open .ob-chat-fab-icon,.ob-chat.is-open .ob-chat-fab-label,.ob-chat.is-open .ob-chat-online{display:none}
+.ob-chat.is-open .ob-chat-fab-x{display:block}
+.ob-chat-fab.pulse{animation:ob-chat-pulse 1.15s ease-out 1}
+@keyframes ob-chat-pulse{
+  0%{box-shadow:0 8px 22px rgba(30,0,6,.38),0 0 0 2px var(--ob-deep),0 0 0 0 rgba(217,180,96,.55)}
+  100%{box-shadow:0 8px 22px rgba(30,0,6,.38),0 0 0 2px var(--ob-deep),0 0 0 16px rgba(217,180,96,0)}
+}
 .ob-chat-fab:focus-visible,.ob-chat-close:focus-visible,.ob-chat-send:focus-visible,.ob-chat-chip:focus-visible,.ob-chat-wa:focus-visible,.ob-chat-tel:focus-visible,.ob-chat-input:focus-visible{
 outline:3px solid var(--ob-gold);outline-offset:3px}
-.ob-chat-panel{position:absolute;right:0;bottom:76px;display:flex;flex-direction:column;width:min(380px,calc(100vw - 24px));
+.ob-chat-panel{position:absolute;right:0;bottom:70px;display:flex;flex-direction:column;width:min(380px,calc(100vw - 24px));
 max-height:min(640px,calc(100dvh - 108px));background:var(--ob-cream);border:3px solid var(--ob-gold);border-radius:16px;
 box-shadow:0 16px 40px rgba(20,0,5,.4);overflow:hidden}
 .ob-chat-panel[hidden]{display:none}
@@ -40,11 +53,17 @@ box-shadow:0 16px 40px rgba(20,0,5,.4);overflow:hidden}
 .ob-chat-send{min-width:48px;min-height:48px;padding:0 14px;border:2px solid #E7CB7E;border-radius:10px;background:linear-gradient(180deg,#FBEDB8,#B98C38);color:var(--ob-ink);font-weight:800;cursor:pointer}
 .ob-chat-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:480px){
+ body{padding-bottom:112px}
  .ob-chat{right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}
- .ob-chat-fab{width:60px;height:60px}
- .ob-chat-panel{position:fixed;left:8px;right:8px;bottom:78px;width:auto;max-height:calc(100dvh - 96px);border-radius:14px}
+ .ob-chat-fab{max-width:calc(100vw - 20px);padding:0 16px 0 12px}
+ .ob-chat-panel{position:fixed;left:8px;right:8px;bottom:80px;width:auto;max-height:calc(100dvh - 100px);border-radius:14px}
  .ob-chat-tel{width:100%}
+}
+@media (max-width:399px){
+ .ob-chat-fab-full{display:none}
+ .ob-chat-fab-short{display:inline}
 }
 @media (prefers-reduced-motion:reduce){
  .ob-chat-fab,.ob-chat-panel{transition:none}
+ .ob-chat-fab.pulse{animation:none}
 }

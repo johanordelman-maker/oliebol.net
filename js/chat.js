@@ -5,6 +5,20 @@
   /* ===== Openingstijden: hier aanpassen ===== */
   var HOURS = {
     seasonEnd: "31 januari 2027",
+    seasonStart: "2026-12-01",
+    seasonEndDate: "2027-01-31",
+    weekly: {
+      december: { days: [1, 2, 3, 4, 5, 6], open: "11:00", close: "17:30" },
+      january: { days: [2, 3, 4, 5, 6], open: "11:00", close: "17:30" }
+    },
+    specials: {
+      "2026-12-24": { open: "11:00", close: "16:00" },
+      "2026-12-25": null,
+      "2026-12-26": null,
+      "2026-12-27": null,
+      "2026-12-31": { open: "07:30", close: "18:00" },
+      "2027-01-01": null
+    },
     lines: [
       { label: "December: maandag t/m zaterdag", value: "11:00–17:30" },
       { label: "Januari: dinsdag t/m zaterdag", value: "11:00–17:30" },
@@ -49,6 +63,44 @@
   function fallbackText() {
     return "Dat weet ik niet zeker. App ons via WhatsApp of bel " + CONTACT.phoneDisplay + ", dan helpen we je verder.";
   }
+
+  function amsterdamNow() {
+    var parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Amsterdam",
+      year: "numeric", month: "2-digit", day: "2-digit",
+      weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(new Date());
+    var map = {};
+    for (var i = 0; i < parts.length; i++) map[parts[i].type] = parts[i].value;
+    var week = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    return {
+      date: map.year + "-" + map.month + "-" + map.day,
+      month: Number(map.month),
+      day: week[map.weekday],
+      minutes: Number(map.hour) * 60 + Number(map.minute)
+    };
+  }
+
+  function toMinutes(hhmm) {
+    var bits = String(hhmm).split(":");
+    return Number(bits[0]) * 60 + Number(bits[1]);
+  }
+
+  function isOpenNow() {
+    var now = amsterdamNow();
+    if (now.date < HOURS.seasonStart || now.date > HOURS.seasonEndDate) return false;
+    var slot = Object.prototype.hasOwnProperty.call(HOURS.specials, now.date)
+      ? HOURS.specials[now.date]
+      : (now.month === 12 ? HOURS.weekly.december : now.month === 1 ? HOURS.weekly.january : null);
+    if (!slot) return false;
+    if (slot.days && slot.days.indexOf(now.day) === -1) return false;
+    return now.minutes >= toMinutes(slot.open) && now.minutes < toMinutes(slot.close);
+  }
+
+  var CHAT_ICON =
+    '<svg class="ob-chat-fab-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+      '<path fill="currentColor" d="M4.2 3.5h15.6A2.7 2.7 0 0 1 22.5 6.2v8.1a2.7 2.7 0 0 1-2.7 2.7H10.1L5 21.2v-4.2H4.2A2.7 2.7 0 0 1 1.5 14.3V6.2A2.7 2.7 0 0 1 4.2 3.5zm2.1 5.1a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zm5.7 0a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zm5.7 0a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/>' +
+    "</svg>";
 
   var FAQ = {
     hours: { answer: hoursText },
@@ -175,7 +227,10 @@
         "</form>" +
       "</div>" +
       '<button type="button" class="ob-chat-fab" id="ob-chat-fab" aria-expanded="false" aria-controls="ob-chat-panel" aria-label="Chat openen">' +
-        '<img src="/favicon.svg" alt="" width="40" height="40">' +
+        CHAT_ICON +
+        '<span class="ob-chat-fab-label"><span class="ob-chat-fab-full">Vragen? Chat met ons</span><span class="ob-chat-fab-short">Chat met ons</span></span>' +
+        '<span class="ob-chat-fab-x" aria-hidden="true">×</span>' +
+        '<span class="ob-chat-online" hidden></span>' +
       "</button>";
 
     document.body.appendChild(root);
@@ -224,6 +279,7 @@
 
     function openChat() {
       panel.hidden = false;
+      root.classList.add("is-open");
       fab.setAttribute("aria-expanded", "true");
       fab.setAttribute("aria-label", "Chat sluiten");
       greet();
@@ -232,9 +288,21 @@
 
     function closeChat() {
       panel.hidden = true;
+      root.classList.remove("is-open");
       fab.setAttribute("aria-expanded", "false");
       fab.setAttribute("aria-label", "Chat openen");
       fab.focus();
+    }
+
+    if (isOpenNow()) {
+      var online = fab.querySelector(".ob-chat-online");
+      if (online) online.hidden = false;
+    }
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      fab.classList.add("pulse");
+      fab.addEventListener("animationend", function () {
+        fab.classList.remove("pulse");
+      });
     }
 
     fab.addEventListener("click", function () {
@@ -269,5 +337,5 @@
     });
   });
 
-  window.OliebolChat = { matchFaq: matchFaq, answerFor: answerFor, hoursText: hoursText };
+  window.OliebolChat = { matchFaq: matchFaq, answerFor: answerFor, hoursText: hoursText, isOpenNow: isOpenNow };
 })();
