@@ -4,7 +4,7 @@
 
   /* ===== Openingstijden: hier aanpassen ===== */
   var HOURS = {
-    seasonEnd: "31 januari 2027",
+    seasonEnd: "zaterdag 30 januari 2027",
     lines: [
       { label: "December: maandag t/m zaterdag", value: "11:00–17:30" },
       { label: "Januari: dinsdag t/m zaterdag", value: "11:00–17:30" },
